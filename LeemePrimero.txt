@@ -1,0 +1,10 @@
+Recuerda que en adelante para cargar archivos en el repositorio debemos seguir los siguientes pasos:
+
+1-Añadir archivos (se indica que archivos se van a cargar. El . permite añadir TODOS los archivos de una carpeta): 
+git add .
+
+2-Hacer commit (Se "empaquetan" los archivos que se quieren cargar en el repositorio":
+git commit -m "Mensaje descriptivo de lo que se esta cargando"
+
+3-Hacer push (Se envía o sube el paquete de archivos al servidor):
+git push 
